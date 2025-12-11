@@ -1,4 +1,4 @@
-# Install script for directory: /c/Users/Usuario/Desktop/Estructura/pocat-moon-structure
+# Install script for directory: /Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -34,13 +34,13 @@ endif()
 
 # Set path to fallback-tool for dependency-resolution.
 if(NOT DEFINED CMAKE_OBJDUMP)
-  set(CMAKE_OBJDUMP "/c/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/13.2 Rel1/bin/arm-none-eabi-objdump.exe")
+  set(CMAKE_OBJDUMP "/Applications/ArmGNUToolchain/13.2.Rel1/arm-none-eabi/bin/arm-none-eabi-objdump")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/c/Users/Usuario/Desktop/Estructura/pocat-moon-structure/build/install_local_manifest.txt"
+  file(WRITE "/Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -56,6 +56,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/c/Users/Usuario/Desktop/Estructura/pocat-moon-structure/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "/Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

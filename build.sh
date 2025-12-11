@@ -1,7 +1,8 @@
 #!/bin/bash
 
 # Let's build the project
-export PATH="/c/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/13.2 Rel1/bin:$PATH"
+#export PATH="/c/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/13.2 Rel1/bin:$PATH"
+export PATH="/Applications/ArmGNUToolchain/13.2.Rel1/arm-none-eabi/bin:$PATH"
 rm -rf build
 mkdir build
 cd build

@@ -1,3 +1,3 @@
-/c/Users/Usuario/Desktop/Estructura/pocat-moon-structure/build/CMakeFiles/pocat_moon_sw.elf.dir
-/c/Users/Usuario/Desktop/Estructura/pocat-moon-structure/build/CMakeFiles/edit_cache.dir
-/c/Users/Usuario/Desktop/Estructura/pocat-moon-structure/build/CMakeFiles/rebuild_cache.dir
+/Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw/build/CMakeFiles/pocat_moon_sw.elf.dir
+/Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw/build/CMakeFiles/edit_cache.dir
+/Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw/build/CMakeFiles/rebuild_cache.dir

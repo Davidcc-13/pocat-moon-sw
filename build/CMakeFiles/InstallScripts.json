@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/c/Users/Usuario/Desktop/Estructura/pocat-moon-structure/build/cmake_install.cmake"
+		"/Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

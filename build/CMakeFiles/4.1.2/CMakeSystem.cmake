@@ -1,9 +1,9 @@
-set(CMAKE_HOST_SYSTEM "MSYS-3.6.5-0eeda3e1.x86_64")
-set(CMAKE_HOST_SYSTEM_NAME "MSYS")
-set(CMAKE_HOST_SYSTEM_VERSION "3.6.5-0eeda3e1.x86_64")
-set(CMAKE_HOST_SYSTEM_PROCESSOR "x86_64")
+set(CMAKE_HOST_SYSTEM "Darwin-22.3.0")
+set(CMAKE_HOST_SYSTEM_NAME "Darwin")
+set(CMAKE_HOST_SYSTEM_VERSION "22.3.0")
+set(CMAKE_HOST_SYSTEM_PROCESSOR "arm64")
 
-include("/c/Users/Usuario/Desktop/Estructura/pocat-moon-structure/cmake/toolchain.cmake")
+include("/Users/yako/Desktop/nanosat/pocat-moon-sw/pocat-moon-sw/cmake/toolchain.cmake")
 
 set(CMAKE_SYSTEM "Generic")
 set(CMAKE_SYSTEM_NAME "Generic")
